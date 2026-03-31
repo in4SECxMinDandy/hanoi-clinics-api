@@ -1,0 +1,179 @@
+{
+  "description": "Danh sách quận/huyện tại Hà Nội",
+  "districts": [
+    {
+      "id": "dong_da",
+      "name": "Đống Đa",
+      "type": "quan",
+      "coordinates": { "lat": 21.0086, "lng": 105.8295 }
+    },
+    {
+      "id": "ba_dinh",
+      "name": "Ba Đình",
+      "type": "quan",
+      "coordinates": { "lat": 21.0358, "lng": 105.8202 }
+    },
+    {
+      "id": "hoan_kiem",
+      "name": "Hoàn Kiếm",
+      "type": "quan",
+      "coordinates": { "lat": 21.0282, "lng": 105.8523 }
+    },
+    {
+      "id": "hai_ba_trung",
+      "name": "Hai Bà Trưng",
+      "type": "quan",
+      "coordinates": { "lat": 21.0066, "lng": 105.8658 }
+    },
+    {
+      "id": "thanh_xuan",
+      "name": "Thanh Xuân",
+      "type": "quan",
+      "coordinates": { "lat": 20.9952, "lng": 105.8097 }
+    },
+    {
+      "id": "cau_giay",
+      "name": "Cầu Giấy",
+      "type": "quan",
+      "coordinates": { "lat": 21.0333, "lng": 105.7879 }
+    },
+    {
+      "id": "tay_ho",
+      "name": "Tây Hồ",
+      "type": "quan",
+      "coordinates": { "lat": 21.0617, "lng": 105.8027 }
+    },
+    {
+      "id": "long_bien",
+      "name": "Long Biên",
+      "type": "quan",
+      "coordinates": { "lat": 21.0467, "lng": 105.8839 }
+    },
+    {
+      "id": "nam_tu_liem",
+      "name": "Nam Từ Liêm",
+      "type": "quan",
+      "coordinates": { "lat": 21.0187, "lng": 105.7586 }
+    },
+    {
+      "id": "bac_tu_liem",
+      "name": "Bắc Từ Liêm",
+      "type": "quan",
+      "coordinates": { "lat": 21.0489, "lng": 105.7493 }
+    },
+    {
+      "id": "ha_dong",
+      "name": "Hà Đông",
+      "type": "quan",
+      "coordinates": { "lat": 20.9681, "lng": 105.7853 }
+    },
+    {
+      "id": "hoang_mai",
+      "name": "Hoàng Mai",
+      "type": "quan",
+      "coordinates": { "lat": 20.9773, "lng": 105.8584 }
+    },
+    {
+      "id": "dong_anh",
+      "name": "Đông Anh",
+      "type": "huyen",
+      "coordinates": { "lat": 21.1350, "lng": 105.8250 }
+    },
+    {
+      "id": "gia_lam",
+      "name": "Gia Lâm",
+      "type": "huyen",
+      "coordinates": { "lat": 21.0860, "lng": 105.9320 }
+    },
+    {
+      "id": "soc_son",
+      "name": "Sóc Sơn",
+      "type": "huyen",
+      "coordinates": { "lat": 21.2480, "lng": 105.8670 }
+    },
+    {
+      "id": "son_tay",
+      "name": "Sơn Tây",
+      "type": "thi_xa",
+      "coordinates": { "lat": 21.1390, "lng": 105.5050 }
+    },
+    {
+      "id": "thanh_tri",
+      "name": "Thanh Trì",
+      "type": "huyen",
+      "coordinates": { "lat": 20.9250, "lng": 105.8330 }
+    },
+    {
+      "id": "me_linh",
+      "name": "Mê Linh",
+      "type": "huyen",
+      "coordinates": { "lat": 21.1570, "lng": 105.7150 }
+    },
+    {
+      "id": "chuong_my",
+      "name": "Chương Mỹ",
+      "type": "huyen",
+      "coordinates": { "lat": 20.8720, "lng": 105.6870 }
+    },
+    {
+      "id": "dan_phuong",
+      "name": "Đan Phượng",
+      "type": "huyen",
+      "coordinates": { "lat": 21.1100, "lng": 105.6850 }
+    },
+    {
+      "id": "hoai_duc",
+      "name": "Hoài Đức",
+      "type": "huyen",
+      "coordinates": { "lat": 21.0520, "lng": 105.6880 }
+    },
+    {
+      "id": "my_duc",
+      "name": "Mỹ Đức",
+      "type": "huyen",
+      "coordinates": { "lat": 20.7770, "lng": 105.6920 }
+    },
+    {
+      "id": "phu_xuyen",
+      "name": "Phú Xuyên",
+      "type": "huyen",
+      "coordinates": { "lat": 20.7120, "lng": 105.8220 }
+    },
+    {
+      "id": "phuc_tho",
+      "name": "Phúc Thọ",
+      "type": "huyen",
+      "coordinates": { "lat": 21.0770, "lng": 105.5830 }
+    },
+    {
+      "id": "quoc_oai",
+      "name": "Quốc Oai",
+      "type": "huyen",
+      "coordinates": { "lat": 21.0160, "lng": 105.6220 }
+    },
+    {
+      "id": "thach_that",
+      "name": "Thạch Thất",
+      "type": "huyen",
+      "coordinates": { "lat": 21.0320, "lng": 105.5720 }
+    },
+    {
+      "id": "thanh_oai",
+      "name": "Thanh Oai",
+      "type": "huyen",
+      "coordinates": { "lat": 20.8660, "lng": 105.7440 }
+    },
+    {
+      "id": "thuong_tin",
+      "name": "Thường Tín",
+      "type": "huyen",
+      "coordinates": { "lat": 20.8220, "lng": 105.7780 }
+    },
+    {
+      "id": "ung_hoa",
+      "name": "Ứng Hòa",
+      "type": "huyen",
+      "coordinates": { "lat": 20.7800, "lng": 105.6250 }
+    }
+  ]
+}
