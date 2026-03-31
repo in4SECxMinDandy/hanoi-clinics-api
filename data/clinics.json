@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Phòng khám Đa khoa Hưng Thịnh",
+    "address": "380 Xã Đàn, Đống Đa, Hà Nội",
+    "district": "dong_da",
+    "phone": "024-3852-3852",
+    "type": "da_khoa",
+    "coordinates": { "lat": 21.0245, "lng": 105.8412 }
+  },
+  {
+    "id": 2,
+    "name": "Phòng khám Đa khoa Thái Hà",
+    "address": "11 Thái Hà, Đống Đa, Hà Nội",
+    "district": "dong_da",
+    "phone": "024-3537-3537",
+    "type": "da_khoa",
+    "coordinates": { "lat": 21.0198, "lng": 105.8321 }
+  },
+  {
+    "id": 3,
+    "name": "Phòng khám JIO Health",
+    "address": "29 Liễu Giai, Ba Đình, Hà Nội",
+    "district": "ba_dinh",
+    "phone": "024-7109-7109",
+    "type": "da_khoa",
+    "coordinates": { "lat": 21.0362, "lng": 105.8163 }
+  },
+  {
+    "id": 4,
+    "name": "Phòng khám Đa khoa Medlatec",
+    "address": "42-44 Nghĩa Dũng, Ba Đình, Hà Nội",
+    "district": "ba_dinh",
+    "phone": "1900-56-56-56",
+    "type": "xet_nghiem",
+    "coordinates": { "lat": 21.0421, "lng": 105.8385 }
+  },
+  {
+    "id": 5,
+    "name": "Phòng khám Nha khoa Việt Mỹ",
+    "address": "12 Tràng Thi, Hoàn Kiếm, Hà Nội",
+    "district": "hoan_kiem",
+    "phone": "024-3938-3938",
+    "type": "nha_khoa",
+    "coordinates": { "lat": 21.0289, "lng": 105.8483 }
+  }
+]
